@@ -2,11 +2,6 @@
 
 <img width="250" align="right" src="https://media2.giphy.com/media/NHvv0Bo3oGq1eTBDd1/giphy.webp">
 
-<img align="left"
-     src="https://media2.giphy.com/media/NHvv0Bo3oGq1eTBDd1/giphy.gif"
-     width="350"
-     alt="Programming animation" />
-
 ### A little about me
 
 - 🎓 Hold a BSc. degree in Systems and Biomedical Engineering - Cairo University, Class of 2026.
