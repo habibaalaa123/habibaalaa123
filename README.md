@@ -1,10 +1,11 @@
-## Hey 👋, I'm Habiba
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&width=435&lines=Hi%2C+I'm+Habiba+%F0%9F%91%8B;Incoming+MSc+Student+at+UAlberta)](https://git.io/typing-svg)
 
-I'm **Habiba Mohamed**, a Transportation Engineering MSc student at university of Alberta interested in **artificial intelligence, computer vision,
-and their applications in healthcare and transportation**.
+<img width="250" align="right" src="https://media2.giphy.com/media/NHvv0Bo3oGq1eTBDd1/giphy.webp">
 
-<img align="right" src="assets/coding.gif" width="360"
-     alt="Coding illustration">
+<img align="left"
+     src="https://media2.giphy.com/media/NHvv0Bo3oGq1eTBDd1/giphy.gif"
+     width="350"
+     alt="Programming animation" />
 
 ### A little about me
 
@@ -50,6 +51,8 @@ and their applications in healthcare and transportation**.
   <img src="https://skillicons.dev/icons?i=blender&theme=dark"
        alt="Blender" />
 </p>
+
+
 
 <!--
 **habibaalaa123/habibaalaa123** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
