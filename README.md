@@ -1,7 +1,6 @@
 ## Hey 👋, I'm Habiba
 
-I'm **Habiba Mohamed**, a Systems and Biomedical Engineering
-graduate interested in **artificial intelligence, computer vision,
+I'm **Habiba Mohamed**, a Transportation Engineering MSc student at university of Alberta interested in **artificial intelligence, computer vision,
 and their applications in healthcare and transportation**.
 
 <img align="right" src="assets/coding.gif" width="360"
@@ -9,8 +8,7 @@ and their applications in healthcare and transportation**.
 
 ### A little about me
 
-- 🎓 Incoming **M.Sc. student in Transportation Engineering**
-  at the **University of Alberta**, starting Winter 2027.
+- 🎓 Hold a BSc. degree in Systems and Biomedical Engineering - Cairo University, Class of 2026.
 
 - 🔬 Joining **GeoTrans Lab** as a Research Assistant,
   focusing on AI and computer vision in transportation.
